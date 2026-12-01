@@ -2,6 +2,13 @@
 
 Entries are only added when robots.txt actually changes. No entry = no change that day.
 
+## 2026-12-01
+
+- The "AI crawlers: allowed outside Q&A and textbook pages" block (header text also updated from "AI training crawlers" to "AI and non-Google crawlers") gained 7 new named user agents, previously not mentioned anywhere in the file: **Applebot**, **OAI-SearchBot**, **ChatGPT-User**, **Claude-SearchBot**, **Claude-User**, **PerplexityBot**, **Perplexity-User**.
+- These bots are now subject to the same partial restriction as the existing members of that block (Applebot-Extended, GPTBot, ClaudeBot, CCBot, meta-externalagent): disallowed only from `/question/`, `/textbook-solutions*`, and the standard excluded paths (login, signup, API, etc.) — not blocked site-wide.
+- Net effect: Brainly has explicitly opened up crawl access for OpenAI's search bot (OAI-SearchBot, ChatGPT-User), Anthropic's new search/user bots (Claude-SearchBot, Claude-User), Perplexity (PerplexityBot, Perplexity-User), and Apple's standard Applebot — all now allowed across most of the site, mirroring the access already granted to GPTBot/ClaudeBot/CCBot/Applebot-Extended/meta-externalagent.
+- No Disallow/Allow path changes, no Sitemap changes.
+
 ## 2026-11-25
 
 - Major AI-crawler policy change: a new block labeled "AI training crawlers: allowed outside Q&A and textbook pages" replaces the old per-bot rules at the end of the file.
