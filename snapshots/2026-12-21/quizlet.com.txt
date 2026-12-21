@@ -1,0 +1,1 @@
+FETCH_FAILED: HTTP 403 Forbidden, Captcha Challenge page returned instead of robots.txt content (expected near-daily site-side bot/WAF block).
