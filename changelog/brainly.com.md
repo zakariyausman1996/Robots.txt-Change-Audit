@@ -2,6 +2,12 @@
 
 Entries are only added when robots.txt actually changes. No entry = no change that day.
 
+## 2026-12-22
+
+- New rule added to the "AI and non-Google crawlers" block: `Disallow: /workflow`.
+- This tightens access for every bot in that block: **Applebot-Extended**, **GPTBot**, **ClaudeBot**, **CCBot**, **meta-externalagent**, **Applebot**, **OAI-SearchBot**, **ChatGPT-User**, **Claude-SearchBot**, **Claude-User**, **PerplexityBot**, and **Perplexity-User** — all now also blocked from `/workflow`, in addition to the existing restrictions (`/question/`, `/textbook-solutions*`, login/signup/API paths, etc.). Google-Extended is not named in this file.
+- No other Disallow/Allow path changes, no User-agent block additions or removals, no Sitemap changes.
+
 ## 2026-12-01
 
 - The "AI crawlers: allowed outside Q&A and textbook pages" block (header text also updated from "AI training crawlers" to "AI and non-Google crawlers") gained 7 new named user agents, previously not mentioned anywhere in the file: **Applebot**, **OAI-SearchBot**, **ChatGPT-User**, **Claude-SearchBot**, **Claude-User**, **PerplexityBot**, **Perplexity-User**.
