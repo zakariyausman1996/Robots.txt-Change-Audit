@@ -1,0 +1,1 @@
+FETCH_FAILED: Fetch returned a client-side error/interstitial page (JS/connectivity error message) instead of robots.txt content, consistent with the known intermittent Cloudflare-style block for this domain.

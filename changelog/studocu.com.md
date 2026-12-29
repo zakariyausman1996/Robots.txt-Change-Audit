@@ -2,6 +2,11 @@
 
 Entries are only added when robots.txt actually changes. No entry = no change that day.
 
+## 2026-12-29
+
+- New Sitemap entry added: `Sitemap: https://www.studocu.com/sitemap/category_index.xml` (now 11 Sitemap lines, up from 10).
+- No Disallow/Allow path changes, no User-agent block additions or removals. The site-wide AI-crawler block (GPTBot, Google-Extended, CCBot, ClaudeBot, Applebot-extended, anthropic-ai, Claude-web, etc. — all under `Disallow: /`) is unaffected; PerplexityBot is not named in this file.
+
 ## 2026-12-22
 
 - New Sitemap entry added: `Sitemap: https://www.studocu.com/sitemap/class-recording_index.xml` (now 10 Sitemap lines, up from 9).
